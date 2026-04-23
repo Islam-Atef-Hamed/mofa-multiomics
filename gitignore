@@ -1,0 +1,17 @@
+# R
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Data files (too large for git + may contain patient data)
+data/
+output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive paths
+*.hdf5
+*.rds
